@@ -4,9 +4,7 @@
 2. bubbleChart(using dc.js)
 3. barChart(using dc.js)
 4. imageGrid
-<pre>
 ```
-
 {
     "type": "imageGrid",
     "attributes":[
