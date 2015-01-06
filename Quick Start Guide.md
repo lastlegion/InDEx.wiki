@@ -1,7 +1,7 @@
-#Interactive and Declarative Data Exploration#
+###Interactive and Declarative Data Exploration#
 
 
-### Quick start guide ###
+#### Quick start guide ###
 
 * Install Node.js
 * Clone the repository
