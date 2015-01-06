@@ -8,7 +8,6 @@ The dataDescription.json file is the specification that the data provider provid
 The following is an example of a dataDescription.json file:
 
 ```
-#!json
 [
     {
         "name": "id",
